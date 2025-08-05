@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario</title>
+    <link href="meu.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+    <div class="game">
+        <!-- Contadores -->
+        <div class="contador" id="contador">Pulos: 0</div>
+        <div class="pontos" id="pontos">Pontos: 0 | Recorde: 0</div>
+
+        <!-- Elementos do jogo -->
+        <img src="passaro.gif" class="passaro">
+        <img src="gato.jpeg" class="gato">
+        <img src="hinata.gif" class="hinata" id="hinata">
+
+        <!-- Tela de game over -->
+        <div class="game-over" id="gameOver">
+            <img src="tsuki.jpeg" class="tsuki">
+            <img src="chorando.jpeg" class="hinata-chorando" style="width: 70px;"><br>
+            <button onclick="reiniciarJogo()">Reiniciar</button>
+        </div>
+    </div>
+    <script src="meu.js"></script>
+</body>
+</html>
